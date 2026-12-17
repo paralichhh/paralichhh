@@ -1,4 +1,4 @@
-![](https://komarev.com/ghpvc/?username=paralichhh&style=flat-square&abbreviated=true&label=loser+count&color=a4322a)
+![](https://komarev.com/ghpvc/?username=paralichhh&style=flat-square&abbreviated=true&label=loser+count&color=a4322a) <br/>
 <img src="https://64.media.tumblr.com/2f7a24fd38d52503575b10cdfa64c029/59ea0df23470b17c-d3/s500x750/888d2ccc92534a57608dd7e369c5468d719089b8.gifv" width="180" height="25">
 <img src="https://media1.tenor.com/m/0bj0qcJTpf8AAAAC/blinkies-blinkie.gif" width="180" height="25">
 <img src="https://media1.tenor.com/m/yNQOHeN0JjEAAAAC/south-park-blinkie.gif" width="180" height="25">
